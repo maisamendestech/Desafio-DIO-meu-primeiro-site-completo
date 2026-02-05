@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Horario de Atendimento</title>
+    
+    <style>
+        .tabela-horario {
+    width: 300px;
+    height: 10px;
+    border-collapse: collapse;
+    margin-top: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Cabeçalho */
+.tabela-horario thead th {
+    background-color: #2e2e2e;
+    color: #ffffff;
+    padding: 10px;
+    text-align: left;
+    border: 1px solid #444;
+}
+
+/* Células */
+.tabela-horario td {
+    padding: 10px;
+    border: 1px solid #ccc;
+    text-align: left;
+}
+
+/* Linhas */
+.tabela-horario tbody tr {
+    background-color: #f9f9f9;
+}
+
+/* Opcional: hover elegante */
+.tabela-horario tbody tr:hover {
+    background-color: #eaeaea;
+}
+    </style>
+
+   
+</head>
+<body>
+    <div class="wrapper">
+        <div class="menu" id="menu">
+            <!-- Aqui vai o seu menu -->
+            <ul>
+                <li><a href="#Pagina principal">Pagina Principal</a></li>
+                <li><a href="#Sobre">Sobre a Clinica</a></li>
+                <li><a href="#Horario">Horario de Atendimento</a></li>
+                <li><a href="#Contato">Contato</a></li>
+
+            </ul>
+        </div>
+
+        <div class="main">
+            <div class="header">
+                
+                <!-- Aqui vai o seu header -->
+                 <img src="OIP (2).jpg" alt="Horario de Atendimento">
+            </div>
+    
+            <div class="content">
+        
+                <!-- Aqui vai o seu conteúdo -->
+                 <h2 id="horario">Horário de Atendimento</h2>
+                 <p>Confira abaixo nossos serviços e horários disponíveis: </p>
+
+                 <table class="tabela-horario">
+                  <thead>
+                    <tr>
+                        <th>Serviços</th>
+                        <th>Segunda a Sexta</th>
+
+                        <th>Sábados</th>
+                        <th>Feriados</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                        <td>Ortopedia Geral</td>
+                        <td>08h - 19h</td>
+                        <td>08h - 14h</td>
+                        <td>08h - 14h</td>
+                    </tr>
+                    <tr>
+                        <td>Pediatria</td>
+                        <td>08h - 19h</td>
+                        <td>08h - 18h</td>
+                        <td></td>
+                    </tr>
+                   </tbody>
+                 </table>
+                 <a href="#menu">⬆ Voltar ao menu</a>
+            </div>
+    
+            <div class="footer">
+                <!-- Aqui vai o seu rodapé -->
+                 <p>
+                    Telefone: (81) 9988-9988 <br>
+                     WhatsApp: (81) 97766-7766 
+                 </p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
